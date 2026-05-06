@@ -1,5 +1,6 @@
 const tela = require('readline-sync')
-
+const cadastro = require("./src/cadastro_aluno.ts")
+const listar = require('./src/listar_alunos.ts')
 
 function main() {
 	let loop = true
@@ -14,13 +15,20 @@ function main() {
 				loop = false
 			break
 			case "1":
+				cadastro.telaCadastro()
 			break
 			case "2":
 			break
-			default
+			case "3":
+				listar.listar()
+			break
+			default:
 				console.log("Opção inválida")
+			break
 
+	
 		if(opcao === "0") loop = false
+		}
 	}
 }
 
