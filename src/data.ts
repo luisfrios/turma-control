@@ -6,7 +6,12 @@ function addAluno(nome:string, dataNascimento:string, telefone:string) {
 	alunos.push(`${id};${nome};${dataNascimento};${telefone}`)
 }
 
-function addNotas(idAluno:string, nota1:number, nota2:number, nota3:number)
+function listarAlunos() {
+	for(let i:number = 0; i < alunos.length; i++) {
+		console.log(alunos[i])
+	}
+}
 
-export = { addAluno, addNota }
+function addNotas(idAlunos:string, nota1:number, notas2:number, nota3:number) {}
 
+export = { addAluno, listarAlunos, addNotas }

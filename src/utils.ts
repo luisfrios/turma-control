@@ -9,7 +9,7 @@ function linha(simbolo:string = "=") {
 }
 
 //constrói um cabeçalho da janela atual
-function titulo(text:string) {
+	function titulo(texto:string) {
 	const largura = process.stdout.columns
 
 	//padStart popula no inicio da linha
